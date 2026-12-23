@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://narayanganj-polytechnic-institute.netlify.app/sitemap.xml
